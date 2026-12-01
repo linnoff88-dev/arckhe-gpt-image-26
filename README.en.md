@@ -50,7 +50,7 @@ python3 gerar.py "Paint the vase in the circle blue. Don’t change anything els
 
 Create your API key at https://platform.openai.com/api-keys. It is billed separately from your ChatGPT subscription.
 
-On Windows, use `py` instead of `python3`. Without Git, download the [ZIP](https://github.com/linnoff88-dev/gpt-image-26/archive/refs/heads/main.zip).
+On Windows, use `py` instead of `python3`. Without Git, download the [ZIP](https://github.com/linnoff88-dev/arckhe-gpt-image-26/archive/refs/heads/main.zip).
 
 `python3 gerar.py --help` lists all options and defaults (model `flare`, quality `medium`). Each actual request is billed to your OpenAI account.
 

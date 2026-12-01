@@ -50,7 +50,7 @@ python3 gerar.py "Pinte de azul o vaso no círculo. Nêo mude mais nada. Tire o 
 
 La clave de la API se crea en https://platform.openai.com/api-keys y se cobra por separado de la suscripción de ChatGPT.
 
-En Windows, usa `py` en lugar de `python3`. Sin Git, descarga el [ZIP](https://github.com/linnoff88-dev/gpt-image-26/archive/refs/heads/main.zip).
+En Windows, usa `py` en lugar de `python3`. Sin Git, descarga el [ZIP](https://github.com/linnoff88-dev/arckhe-gpt-image-26/archive/refs/heads/main.zip).
 
 `python3 gerar.py --help` muestra todas las opciones y los valores predeterminados (modelo `flare`, calidad `medium`). Cada solicitud real se cobra en tu cuenta de OpenAI.
 

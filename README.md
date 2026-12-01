@@ -1,8 +1,8 @@
 # GPT Image 2.6 na prêÂ¡tica
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -56,7 +56,7 @@ python3 gerar.py "Pinte de azul o vaso no cêÂ­rculo. NêÂ£o mude mais n
 
 A chave da API êÂ© criada em https://platform.openai.com/api-keys e cobrada êÂ  parte da assinatura do ChatGPT.
 
-No Windows, use `py` no lugar de `python3`. Sem Git, baixe o [ZIP](https://github.com/linnoff88-dev/gpt-image-26/archive/refs/heads/main.zip).
+No Windows, use `py` no lugar de `python3`. Sem Git, baixe o [ZIP](https://github.com/linnoff88-dev/arckhe-gpt-image-26/archive/refs/heads/main.zip).
 
 `python3 gerar.py --help` lista todas as opêÂ§êÂµes e os padrêÂµes (modelo `flare`, qualidade `medium`). Cada pedido real êÂ© cobrado na sua conta da OpenAI.
 
@@ -85,6 +85,6 @@ Feito pelo [ARCKHê AI](https://ARCKHê AI).
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
