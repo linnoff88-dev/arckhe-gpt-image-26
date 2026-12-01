@@ -1,6 +1,6 @@
 # GPT Image 2.6 na prática
 
-[![GPT Image 2.6 na prática](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-gpt-image-26/guia/)
+[![GPT Image 2.6 na prática](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-gpt-image-26/guia/index.html)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -74,4 +74,4 @@ As imagens de exemplo do guia são da documentação da OpenAI.
 
 ---
 
-Feito pelo [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-gpt-image-26).
+Feito pelo [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-gpt-image-26/guia/index.html).
