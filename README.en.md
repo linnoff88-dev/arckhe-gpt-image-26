@@ -1,6 +1,6 @@
 # GPT Image 2.6 in practice
 
-[![GPT Image 2.6 in practice](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/
+[![GPT Image 2.6 in practice](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-gpt-image-26/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ GPT Image 2.6 is OpenAI’s newest image model, already running inside ChatGPT a
 
 ## 📖 User guide
 
-Complete guide (landing page + step-by-step): **https://linnoff88-dev.github.io/
+Complete guide (landing page + step-by-step): **https://linnoff88-dev.github.io/arckhe-gpt-image-26/
 
 🎬 Video: https://www.youtube.com/watch?v=bHTe58nwW3s
 
