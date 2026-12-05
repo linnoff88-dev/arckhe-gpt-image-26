@@ -1,6 +1,6 @@
 # GPT Image 2.6 in practice
 
-[![GPT Image 2.6 in practice](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-gpt-image-26/
+[![GPT Image 2.6 in practice](https://linnoff88-dev.github.io/arckhe-gpt-image-26/guia/)](https://linnoff88-dev.github.io/arckhe-gpt-image-26/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
